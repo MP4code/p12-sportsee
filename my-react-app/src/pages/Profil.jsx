@@ -134,7 +134,9 @@ const Profil = () => {
               className="scoreChart"
               style={{ width: "30%", height: "auto" }}
             >
-              <ScoreChart score={dashboard.user.todayScore} />
+              <ScoreChart
+                score={dashboard.user.score || dashboard.user.todayScore}
+              />
             </div>
           </section>
         </div>

@@ -22,6 +22,11 @@ const ActivityTooltip = ({ active, payload }) => {
 };
 
 const ActivityChart = ({ sessions }) => {
+  const chartData = sessions.map((session, index) => ({
+    ...session,
+    dayNumber: index + 1,
+  }));
+
   return (
     <section className="activity">
       <p>Activité quotidienne</p>
@@ -33,10 +38,10 @@ const ActivityChart = ({ sessions }) => {
       </div>
 
       <ResponsiveContainer width="100%" height={250}>
-        <BarChart data={sessions} barGap={8}>
+        <BarChart data={chartData} barGap={8}>
           <CartesianGrid strokeDasharray="3 3" vertical={false} />
 
-          <XAxis dataKey="day" tickLine={false} />
+          <XAxis dataKey="dayNumber" tickLine={false} />
 
           <YAxis
             yAxisId="weight"

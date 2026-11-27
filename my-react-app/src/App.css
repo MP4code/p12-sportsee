@@ -19,7 +19,7 @@ main {
   max-width: 1440px;
   min-height: 100vh;
   margin: 0 auto;
-  padding: 140px 40px 40px 157px;
+  padding: 8% 40px 40px 10%;
 }
 
 /* Navigation du haut */
@@ -78,8 +78,6 @@ main {
   position: fixed;
   top: 90px;
   bottom: 0;
-
-  /* Suit le bord gauche du site centré */
   left: max(0px, calc((100% - 1440px) / 2));
 
   width: 117px;
@@ -89,8 +87,8 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 5px;
+  justify-content: space-between;
+  padding: 20px 0;
 }
 
 .navsideIcons {
@@ -99,6 +97,7 @@ main {
   align-items: center;
   justify-content: center;
   gap: 20px;
+  padding-block-start: 200px;
 }
 
 .navside p {
@@ -126,6 +125,7 @@ h1 {
   display: flex;
   justify-content: space-between;
   gap: 20px;
+  padding: 5% 0;
 }
 .charts-content {
   width: 80%;
