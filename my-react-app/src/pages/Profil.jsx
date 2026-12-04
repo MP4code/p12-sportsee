@@ -141,13 +141,11 @@ const Profil = () => {
           </section>
         </div>
         <div className="charts-nutrients">
-          <section className="nutriments">
-            <div className="nutrients">
-              {nutrients.map((nutrient) => (
-                <NutrientCard key={nutrient.type} {...nutrient} />
-              ))}
-            </div>
-          </section>
+          <div className="nutrients">
+            {nutrients.map((nutrient) => (
+              <NutrientCard key={nutrient.type} {...nutrient} />
+            ))}
+          </div>
         </div>
       </div>
     </div>

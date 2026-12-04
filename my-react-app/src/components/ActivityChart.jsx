@@ -49,6 +49,7 @@ const ActivityChart = ({ sessions }) => {
             domain={["dataMin - 1", "dataMax + 1"]}
             tickLine={false}
             axisLine={false}
+            tickFormatter={Math.round}
           />
 
           <YAxis yAxisId="calories" domain={[0, "dataMax + 100"]} hide />
