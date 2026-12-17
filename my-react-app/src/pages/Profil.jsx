@@ -99,12 +99,13 @@ const Profil = () => {
 
   return (
     <div className="profil">
-      <p>Source : {source}</p>
       <h1>
         Bonjour{" "}
         <span className="first-name">{dashboard.user.userInfos.firstName}</span>
       </h1>
-      <p>Félicitation ! Vous avez explosé vos objectifs hier 👏</p>
+      <p>
+        Félicitation ! Vous avez explosé vos objectifs hier 👏 Source : {source}
+      </p>
       <div className="charts-Container">
         <div className="charts-content">
           <section className="ActivityQuotidienne">
@@ -112,28 +113,19 @@ const Profil = () => {
           </section>
 
           <section className="charts">
-            <div
-              className="averageSessionsChart"
-              style={{ width: "30%", height: "auto" }}
-            >
+            <div className="averageSessionsChart">
               <AverageSessionsChart
                 sessions={dashboard.averageSessions.sessions}
               />
             </div>
-            <div
-              className="kindActivity"
-              style={{ width: "30%", height: "auto" }}
-            >
+            <div className="kindActivity">
               <KindActivityChart
                 sessions={dashboard.performance.data}
                 kind={dashboard.performance.kind}
               />
             </div>
 
-            <div
-              className="scoreChart"
-              style={{ width: "30%", height: "auto" }}
-            >
+            <div className="scoreChart">
               <ScoreChart
                 score={dashboard.user.score || dashboard.user.todayScore}
               />

@@ -55,7 +55,7 @@ const createDashboard = ({
 /**
  * Charge les données du tableau de bord depuis les mocks ou l'API.
  * @param {number|string} userId - L'identifiant de l'utilisateur.
- * @param {boolean} useMocks - Utilise les mocks si la valeur est true.
+ * @param {boolean} useMocks - Utilise les mocks si la valeur est true sinon utilise l'API.
  * @returns {Promise<Object>} Le tableau de bord construit avec les quatre modèles.
  */
 export const getDashboard = async (userId, useMocks) => {

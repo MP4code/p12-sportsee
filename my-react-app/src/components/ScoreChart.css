@@ -1,7 +1,6 @@
 .scoreChart {
   width: 100%;
   min-width: 0;
-  height: 263px;
   box-sizing: border-box;
   padding: 24px;
   background-color: #fbfbfb;
@@ -19,7 +18,7 @@
   position: relative;
   width: 100%;
   max-width: 200px;
-  height: 200px;
+  aspect-ratio: 1;
   margin: 0 auto;
 }
 
@@ -56,4 +55,23 @@
   font-size: 16px;
   line-height: 26px;
   color: #74798c;
+}
+
+@media (max-height: 800px) {
+  .scoreChart {
+    padding: 12px;
+  }
+
+  .scoreChart_graph {
+    max-width: 150px;
+  }
+
+  .scoreChart_text strong {
+    font-size: 22px;
+  }
+
+  .scoreChart_text span {
+    font-size: 12px;
+    line-height: 16px;
+  }
 }
