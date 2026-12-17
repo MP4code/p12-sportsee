@@ -35,18 +35,9 @@ const KindActivityChart = ({ sessions, kind }) => {
       data={transformedData}
     >
       <PolarGrid />
-      <PolarAngleAxis
-        dataKey="subject"
-        tick={{ fontSize: 12, fill: "#ffffff" }}
-      />
+      <PolarAngleAxis dataKey="subject" tick={{ fontSize: 12 }} />
       <PolarRadiusAxis hide />
-      <Radar
-        name="Performances"
-        dataKey="A"
-        stroke="#fff"
-        fill="#FF0101"
-        fillOpacity={0.7}
-      />
+      <Radar name="Performances" dataKey="A" fill="#FF0101" fillOpacity={0.7} />
     </RadarChart>
   );
 };
