@@ -29,14 +29,15 @@ const ActivityChart = ({ sessions }) => {
 
   return (
     <section className="activity">
-      <p>Activité quotidienne</p>
-      <div className="activity-header">
-        <div className="PoidsColor"></div>
-        <p>Poids (kg)</p>
-        <div className="CaloriesColor"></div>
-        <p>Calories brûlées (kCal)</p>
+      <div className="activity-headerContainer">
+        <p>Activité quotidienne</p>
+        <div className="activity-header">
+          <div className="PoidsColor"></div>
+          <p>Poids (kg)</p>
+          <div className="CaloriesColor"></div>
+          <p>Calories brûlées (kCal)</p>
+        </div>
       </div>
-
       <ResponsiveContainer width="100%" height={250}>
         <BarChart data={chartData} barGap={8}>
           <CartesianGrid strokeDasharray="3 3" vertical={false} />
